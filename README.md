@@ -62,4 +62,5 @@ Ideally, eventually these three models will be consolidated into one that has al
 
 **Norwegian Bride (est late 1890s)**
 
-<img width="1600" height="589" alt="68747470733a2f2f692e696d6775722e636f6d2f6c5647713856712e6a7067" src="https://github.com/user-attachments/assets/64fe8d72-ede9-418a-b8e2-5d8b982bf594" />
+<img width="1098" height="800" alt="68747470733a2f2f692e696d6775722e636f6d2f4d6d7476725a6d2e6a7067" src="https://github.com/user-attachments/assets/6ee6c193-a703-4c46-b3d0-1fdaca6badbb" />
+
