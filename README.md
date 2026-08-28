@@ -53,3 +53,13 @@ There are now three models to choose from in DeOldify. Each of these has key str
 Because the training of the artistic and stable models was done before the "inflection point" of NoGAN training described in "What is NoGAN???" was discovered, I believe this amount of training on them can be knocked down considerably. As far as I can tell, the models were stopped at "good points" that were well beyond where productive training was taking place. I'll be looking into this in the future.
 
 Ideally, eventually these three models will be consolidated into one that has all these good desirable unified. I think there's a path there, but it's going to require more work! So for now, the most practical solution appears to be to maintain multiple models.
+
+**Example Images**
+
+**"Migrant Mother" by Dorothea Lange (1936)**
+
+<img width="1182" height="768" alt="68747470733a2f2f692e696d6775722e636f6d2f427430766e6b652e6a7067" src="https://github.com/user-attachments/assets/066889c8-abc2-4a48-93eb-c43e51e03ddc" />
+
+**Norwegian Bride (est late 1890s)**
+
+<img width="1600" height="589" alt="68747470733a2f2f692e696d6775722e636f6d2f6c5647713856712e6a7067" src="https://github.com/user-attachments/assets/64fe8d72-ede9-418a-b8e2-5d8b982bf594" />
